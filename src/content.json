@@ -1,0 +1,106 @@
+{
+  "Format": "2.8.0",
+  "ConfigSchema": {
+    "EnableMod": {
+      "Description": "Enable this mod",
+      "AllowValues": "true, false",
+      "Default": "true"
+    },
+    "KeepOriginalRecipeToo": {
+      "Description": "Keep the original recipe for Big Chest and Big Stone Chest in addition to the new one",
+      "AllowValues": "true, false",
+      "Default": "false"
+    }
+  },
+
+  "Changes": [
+    {
+      "LogName": "Change recipe for Big Chest and Big Stone Chest",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "Big Chest": "(BC)130 1 388 70 334 2/Home/(BC)BigChest 1/true/none/",
+        "Big Stone Chest": "(BC)232 1 390 200/Home/(BC)BigStoneChest 1/true/none/"
+      },
+      "When": {
+        "EnableMod": true
+      }
+    },
+
+    {
+      "LogName": "Recreate original recipe for Big Chest and Big Stone Chest",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "{{ModId}}.OriginalBigChest": "388 120 334 2/Home/(BC)BigChest 1/true/none/",
+        "{{ModId}}.OriginalBigStoneChest": "390 250/Home/(BC)BigStoneChest 1/true/none/"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true
+      }
+    },
+    {
+      "LogName": "Give original recipe for Big Chest on save load",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "{{ModId}}.OriginalBigChest": "388 120 334 2/Home/(BC)BigChest 1/true/default/"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true,
+        "HasCraftingRecipe": "Big Chest"
+      }
+    },
+    {
+      "LogName": "Give original recipe for Big Stone Chest on save load",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "{{ModId}}.OriginalBigStoneChest": "390 250/Home/(BC)BigStoneChest 1/true/default/"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true,
+        "HasCraftingRecipe": "Big Stone Chest"
+      }
+    },
+    {
+      "LogName": "Give original recipe for Big Chest when purchasing custom recipe from Robin",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [
+        "Carpenter",
+        "Items",
+        "(BC)BigChest (Recipe)",
+        "ActionsOnPurchase"
+      ],
+      "Entries": {
+        "{{ModId}}.OriginalBigChest": "MarkCraftingRecipeKnown Current {{ModId}}.OriginalBigChest"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true
+      }
+    },
+    {
+      "LogName": "Give original recipe for Big Stone Chest when purchasing custom recipe from Dwarf",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [
+        "Dwarf",
+        "Items",
+        "(BC)BigStoneChest (Recipe)",
+        "ActionsOnPurchase"
+      ],
+      "Entries": {
+        "{{ModId}}.OriginalBigStoneChest": "MarkCraftingRecipeKnown Current {{ModId}}.OriginalBigStoneChest"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "BigChest needs SmolChest",
+  "Author": "theveiler",
+  "Version": "1.0.0",
+  "Description": "New recipes for big chests to make them require normal chests instead of wood/stone",
+  "UniqueID": "theveiler.BigChestNeedsSmolChest",
+  "UpdateKeys": ["Nexus:58009"],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": []
+}
