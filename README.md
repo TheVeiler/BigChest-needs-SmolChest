@@ -49,6 +49,10 @@ Compatibility is not guaranteed with mods that alter:
 
 ### Changelog
 
+#### 1.0.1
+
+- Fixed the "invalid config.json" warning when loading the mod for the first time
+
 #### 1.0.0
 
 - Initial release
