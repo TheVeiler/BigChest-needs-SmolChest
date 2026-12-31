@@ -1,4 +1,4 @@
-# BigChest needs SmolChest
+# \[CP\] BigChest needs SmolChest
 
 New recipes for big chests to make them require normal chests instead of wood/stone
 
