@@ -14,6 +14,7 @@
   },
 
   "Changes": [
+    // RECIPE CHANGES
     {
       "LogName": "Change recipe for Big Chest and Big Stone Chest",
       "Action": "EditData",
@@ -26,7 +27,7 @@
         "EnableMod": true
       }
     },
-
+    // ON PURCHASE UNLOCKS
     {
       "LogName": "Recreate original recipe for Big Chest and Big Stone Chest",
       "Action": "EditData",
@@ -38,32 +39,6 @@
       "When": {
         "EnableMod": true,
         "KeepOriginalRecipeToo": true
-      }
-    },
-    {
-      "LogName": "Give original recipe for Big Chest on save load",
-      "Action": "EditData",
-      "Target": "Data/CraftingRecipes",
-      "Entries": {
-        "{{ModId}}.OriginalBigChest": "388 120 334 2/Home/(BC)BigChest 1/true/default/"
-      },
-      "When": {
-        "EnableMod": true,
-        "KeepOriginalRecipeToo": true,
-        "HasCraftingRecipe": "Big Chest"
-      }
-    },
-    {
-      "LogName": "Give original recipe for Big Stone Chest on save load",
-      "Action": "EditData",
-      "Target": "Data/CraftingRecipes",
-      "Entries": {
-        "{{ModId}}.OriginalBigStoneChest": "390 250/Home/(BC)BigStoneChest 1/true/default/"
-      },
-      "When": {
-        "EnableMod": true,
-        "KeepOriginalRecipeToo": true,
-        "HasCraftingRecipe": "Big Stone Chest"
       }
     },
     {
@@ -100,6 +75,33 @@
       "When": {
         "EnableMod": true,
         "KeepOriginalRecipeToo": true
+      }
+    },
+    // ON SAVE LOAD UNLOCKS
+    {
+      "LogName": "Give original recipe for Big Chest on save load",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "{{ModId}}.OriginalBigChest": "388 120 334 2/Home/(BC)BigChest 1/true/default/"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true,
+        "HasCraftingRecipe": "Big Chest"
+      }
+    },
+    {
+      "LogName": "Give original recipe for Big Stone Chest on save load",
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+      "Entries": {
+        "{{ModId}}.OriginalBigStoneChest": "390 250/Home/(BC)BigStoneChest 1/true/default/"
+      },
+      "When": {
+        "EnableMod": true,
+        "KeepOriginalRecipeToo": true,
+        "HasCraftingRecipe": "Big Stone Chest"
       }
     }
   ]
