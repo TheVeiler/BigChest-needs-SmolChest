@@ -25,6 +25,8 @@ When upgrading my storage, I often find myself with loads of small chests I don'
 
 These override the vanilla recipes, so you can safely add this mod to an existing save.
 
+Note: Even though I'd love to, I can't make the original recipes appear next to the new ones, because the crafting recipes can't be ordered internally. That will most likely not change in next Stardew Valley updates, so your best bet would be a mod that changes how recipes are displayed, like [Better Crafting](https://www.nexusmods.com/stardewvalley/mods/11115).
+
 ## Installation
 
 1. Unzip the mod folder into _Stardew Valley/Mods_.
